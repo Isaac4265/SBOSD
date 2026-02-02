@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SBOSD Ghana | Sustainable Development</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container nav-flex">
+    <h2 class="logo">SBOSD Ghana</h2>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact" class="btn-nav">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container hero-content">
+    <h1>Empowering Rural Communities in Ghana</h1>
+    <p>
+      Sustainable development through education, agriculture,
+      environmental management, and community empowerment.
+    </p>
+    <div class="hero-buttons">
+      <a href="#programs" class="btn primary">Our Work</a>
+      <a href="#donate" class="btn secondary">Support Us</a>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section light">
+  <div class="container grid">
+    <div>
+      <h2>Who We Are</h2>
+      <p>
+        Student Business Organization for Sustainable Development (SBOSD)
+        is a non-governmental organization committed to improving lives in
+        rural Ghana through sustainable and inclusive development initiatives.
+      </p>
+      <ul class="checklist">
+        <li>Promoting sustainable rural development</li>
+        <li>Supporting education and healthcare access</li>
+        <li>Empowering farmers and local economies</li>
+        <li>Environmental resource management</li>
+      </ul>
+    </div>
+    <img src="assets/images/community.jpg" alt="SBOSD community work">
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs" class="section">
+  <div class="container">
+    <h2 class="center">Our Core Programs</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Education Support</h3>
+        <p>Improving access to quality education in rural communities.</p>
+      </div>
+      <div class="card">
+        <h3>Agricultural Development</h3>
+        <p>Supporting farmers with resources, training, and incentives.</p>
+      </div>
+      <div class="card">
+        <h3>Water & Sanitation</h3>
+        <p>Boreholes and sanitation facilities for healthier communities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section light">
+  <div class="container">
+    <h2 class="center">Recent Projects</h2>
+    <div class="cards">
+      <div class="card image-card">
+        <img src="assets/images/borehole.jpg" alt="">
+        <h3>Borehole Installation</h3>
+        <p>Clean water access for rural villages.</p>
+      </div>
+      <div class="card image-card">
+        <img src="assets/images/school.jpg" alt="">
+        <h3>Community Schools</h3>
+        <p>Safe learning environments for children.</p>
+      </div>
+      <div class="card image-card">
+        <img src="assets/images/farm.jpg" alt="">
+        <h3>Farmer Support Programs</h3>
+        <p>Empowering local agricultural economies.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DONATE -->
+<section id="donate" class="section donate">
+  <div class="container center">
+    <h2>Support Our Mission</h2>
+    <p>Your contribution helps create sustainable change.</p>
+    <a href="#" class="btn primary large">Donate Now</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>SBOSD Ghana</h3>
+      <p>Building sustainable futures for rural communities.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <p>Email: info@sbosdghana.org</p>
+    </div>
+  </div>
+  <p class="copyright">
+    © 2026 SBOSD Ghana. All Rights Reserved.
+  </p>
+</footer>
+
+</body>
+</html>
